@@ -12,3 +12,5 @@ Features:
 Download Tokens UA – and your token catalog will always be with you!
 
 If you have any questions or suggestions about the Tokens UA app, please feel free to email us at `mykolaapps@gmail.com`.
+
+The use, copying, or distribution of token images without the prior consent of the app's author is prohibited.
