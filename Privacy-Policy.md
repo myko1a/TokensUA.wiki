@@ -1,6 +1,6 @@
 # Privacy Tokens UA
 
-_Last updated: January 21, 2025_
+_Last updated: January 22, 2025_
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my SERVICE.
 If you choose to use my SERVICE, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing the SERVICE. I will not use or share your information with anyone except as described in this Privacy Policy.
@@ -8,7 +8,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 
 ### Information Collection and Use
-This app does not collect user information, except list of your wishlist and your collections list.
+This app does not collect user information, except list of your wishlist and your collections list (stored on your devices or your iCloud).
 
 ### Log Data
 I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (IP) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
